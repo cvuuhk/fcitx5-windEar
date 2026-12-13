@@ -188,7 +188,8 @@ private:
                 return "FAIL focus-changed\n";
             }
             ic->commitString(text);
-            armed_ = false;
+            // Keep the context armed so streaming mode can commit multiple
+            // segments; DISARM or a focus change will clear it.
             return "OK\n";
         }
         if (line == "PING") {

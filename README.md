@@ -7,7 +7,7 @@ WindEar 的 fcitx5 上屏插件。监听 `$XDG_RUNTIME_DIR/windEar/plugin.sock`�
   `InputContext::commitString()`
 - 焦点或输入框变化时返回 `FAIL focus-changed`，由 daemon 丢弃文本
 
-daemon 在 **[windEard](https://github.com/cvuuhk/windEard)**。
+daemon 在 **[windEard](https://github.com/cvuuhk/windEard)**。模型由 windEard 管理，详见 windEard README 的「模型」一节。
 
 ## 构建
 
